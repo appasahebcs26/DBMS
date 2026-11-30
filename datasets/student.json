@@ -1,0 +1,55 @@
+[{
+  "_id": {
+    "$oid": "6b03b47e3f8c9ceeced8e3c9"
+  },
+  "RollNo": "1BM26CS484-T",
+  "Age": 19,
+  "Cont": "9876984392",
+  "email": "appasaheb.cs26@bmsce.ac.in"
+},
+{
+  "_id": {
+    "$oid": "6b03b8e63f8c9ceeced8e3cb"
+  },
+  "RollNo": 2,
+  "Age": 22,
+  "Cont": 9976,
+  "email": "anushka.de9@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b03b8e63f8c9ceeced8e3cc"
+  },
+  "RollNo": 3,
+  "Age": 21,
+  "Cont": 5576,
+  "email": "anubhav.de9@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b03b8e63f8c9ceeced8e3cd"
+  },
+  "RollNo": 4,
+  "Age": 20,
+  "Cont": 4476,
+  "email": "pani.de9@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b03b8e63f8c9ceeced8e3ce"
+  },
+  "RollNo": 10,
+  "Age": 23,
+  "Cont": 2276,
+  "email": "appasaheb10@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b03b9983f8c9ceeced8e3cf"
+  },
+  "RollNo": 11,
+  "Age": 22,
+  "Cont": "9876543210",
+  "email": "student11@gmail.com",
+  "Name": "FEM"
+}]
